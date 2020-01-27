@@ -5,3 +5,7 @@ image::https://github.com/Arnaud04/image/blob/master/diamond_square_noRandom.PNG
 Diamond Square with random
 
 image::https://github.com/Arnaud04/image/blob/master/diamonSquareRand.PNG[Diamond Square with random]
+
+Diamond Square with setting elements
+
+image::https://github.com/Arnaud04/image/blob/master/label_element.jpg[labels Element]
