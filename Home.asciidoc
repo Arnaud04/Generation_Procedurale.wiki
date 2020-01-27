@@ -1,1 +1,1 @@
-r
+image::https://github.com/Arnaud04/image/blob/master/diamond_square_noRandom.PNG[Diamond Square with no random]
